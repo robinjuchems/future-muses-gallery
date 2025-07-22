@@ -1,5 +1,6 @@
 import Navigation from '@/components/Navigation';
 import FeedPost from '@/components/FeedPost';
+import Footer from '@/components/Footer';
 
 // Import muse images
 import lovabellHero from '@/assets/lovabell-hero.jpg';
@@ -144,6 +145,8 @@ const Index = () => {
           </div>
         </div>
       </div>
+      
+      <Footer />
     </div>
   );
 };
