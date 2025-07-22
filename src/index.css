@@ -8,41 +8,41 @@
 
 @layer base {
   :root {
-    /* Base Colors - Clean & Minimal */
-    --background: 0 0% 100%;
-    --foreground: 0 0% 20%;
+    /* Base Colors - Dark Theme */
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
     
     /* Card & Surfaces */
-    --card: 0 0% 100%;
-    --card-foreground: 0 0% 20%;
+    --card: 0 0% 8%;
+    --card-foreground: 0 0% 100%;
     
-    /* Primary - Deep Black for Premium Feel */
-    --primary: 0 0% 0%;
-    --primary-foreground: 0 0% 100%;
+    /* Primary - White for Premium Feel */
+    --primary: 0 0% 100%;
+    --primary-foreground: 0 0% 0%;
     
-    /* Secondary - Soft Neutrals */
-    --secondary: 0 0% 96%;
-    --secondary-foreground: 0 0% 20%;
+    /* Secondary - Dark Grays */
+    --secondary: 0 0% 12%;
+    --secondary-foreground: 0 0% 100%;
     
     /* Accent - Signature Red */
     --accent: 0 100% 50%;
     --accent-foreground: 0 0% 100%;
     
-    /* Muted - Sophisticated Grays */
-    --muted: 0 0% 96%;
-    --muted-foreground: 0 0% 45%;
+    /* Muted - Dark Grays */
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 70%;
     
     /* Borders & Inputs */
-    --border: 0 0% 90%;
-    --input: 0 0% 96%;
+    --border: 0 0% 20%;
+    --input: 0 0% 15%;
     --ring: 0 100% 50%;
     
     /* Special Design Tokens */
-    --accent-soft: 0 100% 95%;
+    --accent-soft: 0 100% 10%;
     --accent-hover: 0 100% 45%;
-    --luxury-beige: 40 10% 92%;
-    --luxury-pink: 350 30% 88%;
-    --text-light: 0 0% 60%;
+    --luxury-beige: 0 0% 10%;
+    --luxury-pink: 0 0% 12%;
+    --text-light: 0 0% 80%;
     
     /* Shadows & Effects */
     --shadow-elegant: 0 0% 0% / 0.1;

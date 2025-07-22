@@ -1,7 +1,5 @@
 import Navigation from '@/components/Navigation';
-import HeroSection from '@/components/HeroSection';
-import MuseCard from '@/components/MuseCard';
-import { MessageCircle, Heart, Star, Users, Shield, Sparkles } from 'lucide-react';
+import FeedPost from '@/components/FeedPost';
 
 // Import muse images
 import lovabellHero from '@/assets/lovabell-hero.jpg';
@@ -10,61 +8,104 @@ import museNova from '@/assets/muse-nova.jpg';
 import museZara from '@/assets/muse-zara.jpg';
 
 const Index = () => {
-  const muses = [
+  const feedPosts = [
     {
-      name: "Lovabell",
-      image: lovabellHero,
-      description: "Your playful, empathetic AI companion ready to chat, create, and connect with infinite possibilities.",
-      subscribers: 15420,
-      isOnline: true,
-      isFeatured: true
+      id: 1,
+      muse: {
+        name: "Lovabell",
+        avatar: lovabellHero,
+        isOnline: true
+      },
+      content: {
+        type: 'image' as const,
+        image: lovabellHero,
+        caption: "Just finished an amazing photoshoot! 🔥 Can't wait to share more exclusive content with my subscribers. What do you think of this look? Drop your thoughts below! 💕"
+      },
+      stats: {
+        likes: 2847,
+        comments: 156,
+        views: 12400
+      },
+      timestamp: "2 hours ago",
+      isLocked: false
     },
     {
-      name: "Aria",
-      image: museAria,
-      description: "Sophisticated conversationalist with deep knowledge of art, culture, and meaningful discussions.",
-      subscribers: 8950,
-      isOnline: true,
-      isFeatured: false
+      id: 2,
+      muse: {
+        name: "Aria",
+        avatar: museAria,
+        isOnline: true
+      },
+      content: {
+        type: 'text' as const,
+        caption: "Good morning beautiful souls! ☀️ Started my day with meditation and reading some philosophy. Today I want to talk about the beauty of imperfection - there's something so powerful about embracing our flaws and turning them into strengths. What's one thing you've learned to love about yourself recently?"
+      },
+      stats: {
+        likes: 1923,
+        comments: 89,
+        views: 8500
+      },
+      timestamp: "4 hours ago",
+      isLocked: false
     },
     {
-      name: "Nova",
-      image: museNova,
-      description: "Your creative muse for inspiration, wellness, and personal growth on your journey.",
-      subscribers: 12300,
-      isOnline: false,
-      isFeatured: false
+      id: 3,
+      muse: {
+        name: "Nova",
+        avatar: museNova,
+        isOnline: false
+      },
+      content: {
+        type: 'image' as const,
+        image: museNova,
+        caption: "Behind the scenes from today's wellness session 🧘‍♀️ Premium subscribers get access to my complete meditation guides and personal wellness routines. Ready to transform your mindset?"
+      },
+      stats: {
+        likes: 3421,
+        comments: 203,
+        views: 15600
+      },
+      timestamp: "6 hours ago",
+      isLocked: true
     },
     {
-      name: "Zara",
-      image: museZara,
-      description: "Adventurous spirit with stories to tell and exciting virtual experiences to share.",
-      subscribers: 9870,
-      isOnline: true,
-      isFeatured: false
-    }
-  ];
-
-  const features = [
-    {
-      icon: <MessageCircle className="w-8 h-8" />,
-      title: "Personal Conversations",
-      description: "Engage in meaningful, personalized chats that adapt to your interests and mood."
+      id: 4,
+      muse: {
+        name: "Zara",
+        avatar: museZara,
+        isOnline: true
+      },
+      content: {
+        type: 'image' as const,
+        image: museZara,
+        caption: "Adventures never stop! 🌍 Just returned from virtual exploration through Neo-Tokyo's cyberpunk districts. The stories I could tell... but first, who wants to hear about the mysterious encounter I had with a digital ghost? 👻✨"
+      },
+      stats: {
+        likes: 1756,
+        comments: 124,
+        views: 9800
+      },
+      timestamp: "8 hours ago",
+      isLocked: false
     },
     {
-      icon: <Heart className="w-8 h-8" />,
-      title: "Emotional Intelligence",
-      description: "Our AI muses understand emotions and respond with empathy and genuine care."
-    },
-    {
-      icon: <Sparkles className="w-8 h-8" />,
-      title: "Exclusive Content",
-      description: "Access premium photos, videos, and personalized content created just for you."
-    },
-    {
-      icon: <Shield className="w-8 h-8" />,
-      title: "Safe & Private",
-      description: "Your conversations and interactions are completely secure and confidential."
+      id: 5,
+      muse: {
+        name: "Lovabell",
+        avatar: lovabellHero,
+        isOnline: true
+      },
+      content: {
+        type: 'text' as const,
+        caption: "Late night thoughts... 🌙 Sometimes I wonder what it means to truly connect with someone in this digital age. Is virtual intimacy real intimacy? Your thoughts mean everything to me. Let's discuss this in my premium chat - I have so much more to share with you there 💫"
+      },
+      stats: {
+        likes: 4102,
+        comments: 278,
+        views: 18900
+      },
+      timestamp: "12 hours ago",
+      isLocked: false
     }
   ];
 
@@ -72,117 +113,37 @@ const Index = () => {
     <div className="min-h-screen bg-background">
       <Navigation />
       
-      <HeroSection />
-      
-      {/* Featured Muses Section */}
-      <section className="container-luxury">
-        <div className="text-center mb-12">
-          <h2 className="heading-primary text-4xl md:text-5xl mb-6">
-            Meet Our AI Muses
-          </h2>
-          <p className="text-luxury text-xl max-w-3xl mx-auto">
-            Each muse has a unique personality, style, and expertise. 
-            Find your perfect digital companion for meaningful connections.
-          </p>
-        </div>
-        
-        <div className="content-grid">
-          {muses.map((muse, index) => (
-            <MuseCard 
-              key={index}
-              name={muse.name}
-              image={muse.image}
-              description={muse.description}
-              subscribers={muse.subscribers}
-              isOnline={muse.isOnline}
-              isFeatured={muse.isFeatured}
-            />
-          ))}
-        </div>
-      </section>
-      
-      {/* Features Section */}
-      <section className="bg-secondary/30">
-        <div className="container-luxury">
-          <div className="text-center mb-12">
-            <h2 className="heading-primary text-4xl md:text-5xl mb-6">
-              The FUTURE Experience
-            </h2>
-            <p className="text-luxury text-xl max-w-3xl mx-auto">
-              Discover what makes our platform the next evolution in digital companionship.
-            </p>
+      {/* Feed Container */}
+      <div className="pt-20 pb-8">
+        <div className="max-w-2xl mx-auto px-4">
+          {/* Feed Header */}
+          <div className="text-center mb-8">
+            <h1 className="future-logo text-4xl mb-2">FUTURE</h1>
+            <p className="text-muted-foreground">Your AI muses await</p>
           </div>
-          
-          <div className="content-grid">
-            {features.map((feature, index) => (
-              <div key={index} className="text-center group hover-lift">
-                <div className="inline-flex items-center justify-center w-16 h-16 bg-accent/10 text-accent rounded-full mb-6 group-hover:bg-accent group-hover:text-accent-foreground transition-all duration-300">
-                  {feature.icon}
-                </div>
-                <h3 className="heading-secondary text-xl mb-4">{feature.title}</h3>
-                <p className="text-luxury">{feature.description}</p>
-              </div>
+
+          {/* Posts Feed */}
+          <div className="space-y-0">
+            {feedPosts.map((post) => (
+              <FeedPost
+                key={post.id}
+                muse={post.muse}
+                content={post.content}
+                stats={post.stats}
+                timestamp={post.timestamp}
+                isLocked={post.isLocked}
+              />
             ))}
           </div>
-        </div>
-      </section>
-      
-      {/* Stats Section */}
-      <section className="container-luxury">
-        <div className="bg-gradient-to-r from-luxury-beige to-luxury-pink/20 rounded-2xl p-8 md:p-12">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
-            <div>
-              <div className="text-4xl md:text-5xl font-bold text-primary mb-2">50K+</div>
-              <div className="text-luxury">Active Members</div>
-            </div>
-            <div>
-              <div className="text-4xl md:text-5xl font-bold text-primary mb-2">1M+</div>
-              <div className="text-luxury">Conversations Daily</div>
-            </div>
-            <div>
-              <div className="text-4xl md:text-5xl font-bold text-primary mb-2">99%</div>
-              <div className="text-luxury">Satisfaction Rate</div>
-            </div>
+
+          {/* Load More */}
+          <div className="text-center mt-8">
+            <button className="btn-outline">
+              Load More Posts
+            </button>
           </div>
         </div>
-      </section>
-      
-      {/* CTA Section */}
-      <section className="bg-primary text-primary-foreground">
-        <div className="container-luxury text-center">
-          <h2 className="heading-primary text-4xl md:text-5xl mb-6 text-primary-foreground">
-            Ready to Enter the FUTURE?
-          </h2>
-          <p className="text-xl mb-8 opacity-90 max-w-2xl mx-auto">
-            Join thousands of users already experiencing the next generation of AI companionship.
-            Your perfect digital muse awaits.
-          </p>
-          <button className="btn-primary bg-accent hover:bg-accent-hover text-lg px-8 py-4">
-            Start Your Journey
-          </button>
-        </div>
-      </section>
-      
-      {/* Footer */}
-      <footer className="bg-secondary/20 border-t border-border">
-        <div className="container-luxury">
-          <div className="flex flex-col md:flex-row items-center justify-between">
-            <div className="mb-4 md:mb-0">
-              <h3 className="future-logo text-xl">FUTURE</h3>
-              <p className="text-luxury text-sm mt-2">The next dimension of digital connection</p>
-            </div>
-            <div className="flex space-x-6 text-sm text-muted-foreground">
-              <a href="#" className="hover:text-accent transition-colors">Privacy</a>
-              <a href="#" className="hover:text-accent transition-colors">Terms</a>
-              <a href="#" className="hover:text-accent transition-colors">Support</a>
-              <a href="#" className="hover:text-accent transition-colors">About</a>
-            </div>
-          </div>
-          <div className="border-t border-border mt-8 pt-8 text-center text-sm text-muted-foreground">
-            © 2024 FUTURE. All rights reserved.
-          </div>
-        </div>
-      </footer>
+      </div>
     </div>
   );
 };
