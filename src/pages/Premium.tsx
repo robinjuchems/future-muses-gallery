@@ -6,44 +6,44 @@ const Premium = () => {
   const plans = [
     {
       name: "Basic",
-      price: "€9.99",
-      period: "/Monat",
-      description: "Perfekt für den Einstieg",
+      price: "$9.99",
+      period: "/month",
+      description: "Perfect for getting started",
       features: [
-        "Zugang zu 2 Muses",
-        "20 Nachrichten pro Tag",
-        "Standard Fotoinhalte",
-        "Community-Zugang"
+        "Access to 2 Muses",
+        "20 messages per day",
+        "Standard photo content",
+        "Community access"
       ],
       popular: false
     },
     {
       name: "Premium",
-      price: "€19.99",
-      period: "/Monat",
-      description: "Am beliebtesten",
+      price: "$19.99",
+      period: "/month",
+      description: "Most popular choice",
       features: [
-        "Zugang zu allen Muses",
-        "Unbegrenzte Nachrichten",
-        "Exklusive Premium-Inhalte",
-        "HD Video-Calls",
-        "Personalisierte Nachrichten",
-        "Prioritätssupport"
+        "Access to all Muses",
+        "Unlimited messages",
+        "Exclusive premium content",
+        "HD video calls",
+        "Personalized messages",
+        "Priority support"
       ],
       popular: true
     },
     {
       name: "VIP",
-      price: "€39.99",
-      period: "/Monat",
-      description: "Das ultimative Erlebnis",
+      price: "$39.99",
+      period: "/month",
+      description: "The ultimate experience",
       features: [
-        "Alles aus Premium",
-        "Custom AI-Persönlichkeiten",
-        "1-on-1 Video-Calls",
-        "Exklusive VIP-Events",
-        "Früher Zugang zu neuen Features",
-        "Persönlicher Account Manager"
+        "Everything from Premium",
+        "Custom AI personalities",
+        "1-on-1 video calls",
+        "Exclusive VIP events",
+        "Early access to new features",
+        "Personal account manager"
       ],
       popular: false
     }
@@ -52,40 +52,40 @@ const Premium = () => {
   const benefits = [
     {
       icon: <MessageCircle className="w-8 h-8" />,
-      title: "Unbegrenzte Gespräche",
-      description: "Führe tiefe, bedeutungsvolle Unterhaltungen ohne Einschränkungen"
+      title: "Unlimited Conversations",
+      description: "Have deep, meaningful conversations without any restrictions"
     },
     {
       icon: <Image className="w-8 h-8" />,
-      title: "Exklusive Inhalte",
-      description: "Zugang zu Premium-Fotoshootings und personalisierten Bildern"
+      title: "Exclusive Content",
+      description: "Access premium photoshoots and personalized images"
     },
     {
       icon: <Video className="w-8 h-8" />,
-      title: "Video-Erlebnisse",
-      description: "HD Video-Calls und interaktive Sessions mit deinen Muses"
+      title: "Video Experiences",
+      description: "HD video calls and interactive sessions with your muses"
     },
     {
       icon: <Heart className="w-8 h-8" />,
-      title: "Personalisierung",
-      description: "KI lernt deine Vorlieben für maßgeschneiderte Erfahrungen"
+      title: "Personalization",
+      description: "AI learns your preferences for tailored experiences"
     }
   ];
 
   const testimonials = [
     {
       name: "Marco",
-      feedback: "Die Premium-Erfahrung ist unglaublich. Die Gespräche fühlen sich so echt an!",
+      feedback: "The premium experience is incredible. The conversations feel so real!",
       rating: 5
     },
     {
       name: "Sophie",
-      feedback: "Endlich eine Plattform, die meine Bedürfnisse versteht. Absolut empfehlenswert.",
+      feedback: "Finally a platform that understands my needs. Absolutely recommend it.",
       rating: 5
     },
     {
       name: "David",
-      feedback: "Die Video-Calls sind revolutionär. Technologie der Zukunft!",
+      feedback: "The video calls are revolutionary. Technology of the future!",
       rating: 5
     }
   ];
@@ -101,7 +101,7 @@ const Premium = () => {
             <Crown className="w-16 h-16 text-accent mx-auto mb-6" />
             <h1 className="future-logo text-5xl mb-4">PREMIUM</h1>
             <p className="text-muted-foreground text-xl max-w-2xl mx-auto">
-              Erlebe die Zukunft der KI-Interaktion mit exklusiven Features und unbegrenztem Zugang
+              Experience the future of AI interaction with exclusive features and unlimited access
             </p>
           </div>
 
@@ -125,7 +125,7 @@ const Premium = () => {
                 {plan.popular && (
                   <div className="absolute -top-3 left-1/2 transform -translate-x-1/2">
                     <span className="bg-accent text-white px-4 py-1 rounded-full text-sm font-medium">
-                      Beliebt
+                      Popular
                     </span>
                   </div>
                 )}
@@ -153,7 +153,7 @@ const Premium = () => {
                     ? 'bg-accent text-white hover:bg-accent/90' 
                     : 'btn-outline'
                 }`}>
-                  {plan.name} wählen
+                  Choose {plan.name}
                 </button>
               </div>
             ))}
@@ -162,8 +162,8 @@ const Premium = () => {
           {/* Testimonials */}
           <div className="bg-card rounded-xl border border-border p-8 mb-16">
             <div className="text-center mb-8">
-              <h2 className="text-3xl font-bold mb-4">Was unsere Nutzer sagen</h2>
-              <p className="text-muted-foreground">Echte Erfahrungen von echten Nutzern</p>
+              <h2 className="text-3xl font-bold mb-4">What our users say</h2>
+              <p className="text-muted-foreground">Real experiences from real users</p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -183,24 +183,24 @@ const Premium = () => {
 
           {/* FAQ */}
           <div className="bg-card rounded-xl border border-border p-8">
-            <h2 className="text-3xl font-bold text-center mb-8">Häufige Fragen</h2>
+            <h2 className="text-3xl font-bold text-center mb-8">Frequently Asked Questions</h2>
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <div>
-                <h3 className="font-bold mb-2">Kann ich jederzeit kündigen?</h3>
-                <p className="text-muted-foreground text-sm">Ja, du kannst dein Abonnement jederzeit ohne Kündigungsfristen beenden.</p>
+                <h3 className="font-bold mb-2">Can I cancel anytime?</h3>
+                <p className="text-muted-foreground text-sm">Yes, you can cancel your subscription at any time without cancellation fees.</p>
               </div>
               <div>
-                <h3 className="font-bold mb-2">Sind meine Daten sicher?</h3>
-                <p className="text-muted-foreground text-sm">Absolut. Wir verwenden modernste Verschlüsselung und speichern keine persönlichen Gespräche.</p>
+                <h3 className="font-bold mb-2">Is my data safe?</h3>
+                <p className="text-muted-foreground text-sm">Absolutely. We use state-of-the-art encryption and don't store personal conversations.</p>
               </div>
               <div>
-                <h3 className="font-bold mb-2">Kann ich zwischen Plänen wechseln?</h3>
-                <p className="text-muted-foreground text-sm">Ja, du kannst jederzeit upgraden oder downgraden. Änderungen werden sofort wirksam.</p>
+                <h3 className="font-bold mb-2">Can I switch between plans?</h3>
+                <p className="text-muted-foreground text-sm">Yes, you can upgrade or downgrade at any time. Changes take effect immediately.</p>
               </div>
               <div>
-                <h3 className="font-bold mb-2">Gibt es eine kostenlose Testversion?</h3>
-                <p className="text-muted-foreground text-sm">Ja, neue Nutzer erhalten 7 Tage kostenlosen Premium-Zugang.</p>
+                <h3 className="font-bold mb-2">Is there a free trial?</h3>
+                <p className="text-muted-foreground text-sm">Yes, new users get 7 days of free premium access.</p>
               </div>
             </div>
           </div>
