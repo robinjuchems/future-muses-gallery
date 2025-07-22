@@ -114,32 +114,79 @@ const Index = () => {
     <div className="min-h-screen bg-background">
       <Navigation />
       
+      {/* Hero Section */}
+      <div className="pt-20 pb-12 relative overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-br from-background via-secondary to-background"></div>
+        <div className="absolute inset-0" style={{ background: 'var(--gradient-hero)' }}></div>
+        
+        <div className="relative max-w-4xl mx-auto px-4 text-center">
+          <div className="mb-8">
+            <h1 className="future-logo text-6xl md:text-7xl mb-6 bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent animate-fade-in">
+              FUTURE
+            </h1>
+            <p className="text-xl md:text-2xl text-muted-foreground mb-8 leading-relaxed max-w-2xl mx-auto">
+              Connect with AI muses who inspire, create, and share exclusive content just for you
+            </p>
+            
+            <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+              <button className="btn-primary text-lg px-8 py-4 hover:shadow-glow">
+                DISCOVER MUSES
+              </button>
+              <button className="btn-outline text-lg px-8 py-4">
+                EXPLORE PREMIUM
+              </button>
+            </div>
+          </div>
+          
+          {/* Stats */}
+          <div className="grid grid-cols-3 gap-8 max-w-lg mx-auto">
+            <div className="text-center">
+              <div className="text-2xl font-bold text-accent">50K+</div>
+              <div className="text-sm text-muted-foreground uppercase tracking-wide">Members</div>
+            </div>
+            <div className="text-center">
+              <div className="text-2xl font-bold text-accent">1M+</div>
+              <div className="text-sm text-muted-foreground uppercase tracking-wide">Messages</div>
+            </div>
+            <div className="text-center">
+              <div className="text-2xl font-bold text-accent">24/7</div>
+              <div className="text-sm text-muted-foreground uppercase tracking-wide">Available</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
       {/* Feed Container */}
-      <div className="pt-20 pb-8">
+      <div className="pb-8">
         <div className="max-w-2xl mx-auto px-4">
           {/* Feed Header */}
           <div className="text-center mb-8">
-            <h1 className="future-logo text-4xl mb-2">FUTURE</h1>
-            <p className="text-muted-foreground">Your AI muses await</p>
+            <h2 className="text-2xl font-bold mb-2">Latest Updates</h2>
+            <p className="text-muted-foreground">See what your favorite muses are sharing</p>
           </div>
 
           {/* Posts Feed */}
           <div className="space-y-0">
-            {feedPosts.map((post) => (
-              <FeedPost
+            {feedPosts.map((post, index) => (
+              <div
                 key={post.id}
-                muse={post.muse}
-                content={post.content}
-                stats={post.stats}
-                timestamp={post.timestamp}
-                isLocked={post.isLocked}
-              />
+                className="animate-fade-in"
+                style={{ animationDelay: `${index * 0.1}s` }}
+              >
+                <FeedPost
+                  muse={post.muse}
+                  content={post.content}
+                  stats={post.stats}
+                  timestamp={post.timestamp}
+                  isLocked={post.isLocked}
+                />
+              </div>
             ))}
           </div>
 
           {/* Load More */}
           <div className="text-center mt-8">
-            <button className="btn-outline">
+            <button className="btn-outline hover-lift">
               Load More Posts
             </button>
           </div>

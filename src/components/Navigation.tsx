@@ -4,34 +4,68 @@ import { Menu, X, User, Heart, MessageCircle } from 'lucide-react';
 const Navigation = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const location = useLocation();
-  return <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
+  return (
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-md border-b border-border shadow-elegant">
       <div className="max-w-7xl mx-auto px-4 md:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <Link to="/" className="future-logo text-2xl">FUTURESEX</Link>
+            <Link 
+              to="/" 
+              className="future-logo text-2xl hover:text-accent transition-colors duration-300 relative group"
+            >
+              FUTURESEX
+              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover:w-full"></span>
+            </Link>
           </div>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">
-            <Link to="/" className={`nav-link ${location.pathname === '/' ? 'text-accent' : ''}`}>Home</Link>
-            <Link to="/muses" className={`nav-link ${location.pathname === '/muses' ? 'text-accent' : ''}`}>Muses</Link>
-            <Link to="/explore" className={`nav-link ${location.pathname === '/explore' ? 'text-accent' : ''}`}>Explore</Link>
-            <Link to="/premium" className={`nav-link ${location.pathname === '/premium' ? 'text-accent' : ''}`}>Premium</Link>
+            <Link 
+              to="/" 
+              className={`nav-link relative group ${location.pathname === '/' ? 'text-accent' : ''}`}
+            >
+              Home
+              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover:w-full"></span>
+            </Link>
+            <Link 
+              to="/muses" 
+              className={`nav-link relative group ${location.pathname === '/muses' ? 'text-accent' : ''}`}
+            >
+              Muses
+              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover:w-full"></span>
+            </Link>
+            <Link 
+              to="/explore" 
+              className={`nav-link relative group ${location.pathname === '/explore' ? 'text-accent' : ''}`}
+            >
+              Explore
+              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover:w-full"></span>
+            </Link>
+            <Link 
+              to="/premium" 
+              className={`nav-link relative group ${location.pathname === '/premium' ? 'text-accent' : ''}`}
+            >
+              Premium
+              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover:w-full"></span>
+            </Link>
           </div>
 
           {/* Desktop Actions */}
           <div className="hidden md:flex items-center space-x-4">
-            <button className="text-muted-foreground hover:text-accent transition-colors">
+            <button className="p-2 text-muted-foreground hover:text-accent transition-all duration-300 hover:bg-secondary rounded-lg hover:shadow-glow">
               <Heart className="w-5 h-5" />
             </button>
-            <button className="text-muted-foreground hover:text-accent transition-colors">
+            <button className="p-2 text-muted-foreground hover:text-accent transition-all duration-300 hover:bg-secondary rounded-lg hover:shadow-glow">
               <MessageCircle className="w-5 h-5" />
             </button>
-            <Link to="/premium" className="btn-primary">
+            <Link to="/premium" className="btn-primary hover:shadow-glow">
               Subscribe
             </Link>
-            <Link to="/profile" className="text-muted-foreground hover:text-accent transition-colors">
+            <Link 
+              to="/profile" 
+              className="p-2 text-muted-foreground hover:text-accent transition-all duration-300 hover:bg-secondary rounded-lg hover:shadow-glow"
+            >
               <User className="w-6 h-6" />
             </Link>
           </div>
@@ -70,6 +104,7 @@ const Navigation = () => {
             </div>
           </div>}
       </div>
-    </nav>;
+    </nav>
+  );
 };
 export default Navigation;
