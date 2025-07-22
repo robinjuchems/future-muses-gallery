@@ -1,21 +1,21 @@
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 
-// Import men images (using existing assets for now)
-import manAlex from '@/assets/muse-aria.jpg';
-import manMax from '@/assets/muse-nova.jpg';
-import manDaniel from '@/assets/muse-zara.jpg';
-import manLuca from '@/assets/lovabell-hero.jpg';
-import manNico from '@/assets/muse-luna.jpg';
-import manRyan from '@/assets/muse-elena.jpg';
-import manSebastian from '@/assets/muse-ruby.jpg';
+// Import men images
+import manAlexander from '@/assets/man-alexander.jpg';
+import manMaximilian from '@/assets/man-maximilian.jpg';
+import manDaniel from '@/assets/man-daniel.jpg';
+import manLuca from '@/assets/man-luca.jpg';
+import manNicolas from '@/assets/man-nicolas.jpg';
+import manRyan from '@/assets/man-ryan.jpg';
+import manSebastian from '@/assets/man-sebastian.jpg';
 
 const Men = () => {
   const men = [
     {
       id: 1,
       name: "Alexander",
-      avatar: manAlex,
+      avatar: manAlexander,
       description: "Charismatischer Unternehmer mit Leidenschaft für tiefe Gespräche und Abenteuer.",
       followers: "98K",
       posts: 542,
@@ -25,7 +25,7 @@ const Men = () => {
     {
       id: 2,
       name: "Maximilian",
-      avatar: manMax,
+      avatar: manMaximilian,
       description: "Fitness-Coach und Motivationstrainer. Verwandle dein Leben mit Positivität.",
       followers: "134K",
       posts: 867,
@@ -55,7 +55,7 @@ const Men = () => {
     {
       id: 5,
       name: "Nicolas",
-      avatar: manNico,
+      avatar: manNicolas,
       description: "Abenteurer und Reiseenthusiast. Entdecke die Welt gemeinsam mit mir.",
       followers: "89K",
       posts: 445,
