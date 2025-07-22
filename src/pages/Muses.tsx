@@ -1,5 +1,4 @@
 import Navigation from '@/components/Navigation';
-import MuseCard from '@/components/MuseCard';
 import Footer from '@/components/Footer';
 
 // Import muse images

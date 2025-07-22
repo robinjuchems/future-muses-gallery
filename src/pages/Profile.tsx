@@ -10,7 +10,6 @@ const Profile = () => {
   const userStats = {
     name: "Alex",
     joinedDate: "März 2024",
-    totalSpent: "€89.97",
     favoriteMessages: 34,
     activeSubscriptions: 2
   };
