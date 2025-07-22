@@ -184,134 +184,140 @@ const Couples = () => {
             ))}
           </div>
           
-          {/* Inspiration Section for Singles & Couples */}
+          {/* Berlin Style Inspiration Section */}
           <div className="mt-16 bg-gradient-to-br from-card to-secondary rounded-xl border border-border p-8">
             <div className="text-center mb-8">
-              <h2 className="text-3xl font-bold mb-4">Du bist nicht allein 💕</h2>
+              <h2 className="text-3xl font-bold mb-4">Connection Culture</h2>
               <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
-                Ob Single oder in einer Beziehung - hier findest du Inspiration, Verbindung und Gemeinschaft. 
-                Jeder verdient Liebe, Aufmerksamkeit und emotionale Erfüllung.
+                Whether you're solo or coupled up - everyone needs connection. 
+                No judgment, just real experiences and authentic vibes.
               </p>
             </div>
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
               {/* For Singles */}
               <div className="bg-background rounded-lg border border-border p-6">
-                <div className="text-center mb-4">
-                  <div className="text-4xl mb-2">🌟</div>
-                  <h3 className="text-xl font-bold">Für Singles</h3>
+                <div className="flex items-center mb-4">
+                  <div className="w-8 h-8 bg-accent rounded-full mr-3"></div>
+                  <h3 className="text-xl font-bold">Solo Mode</h3>
                 </div>
                 <ul className="space-y-3 text-sm">
                   <li className="flex items-start">
-                    <span className="text-accent mr-2">✨</span>
-                    <span>Entdecke deine eigene Stärke und Schönheit</span>
+                    <span className="text-accent mr-2">→</span>
+                    <span>Own your independence, explore without limits</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="text-accent mr-2">💫</span>
-                    <span>Lerne neue Arten der Verbindung kennen</span>
+                    <span className="text-accent mr-2">→</span>
+                    <span>Connect on your terms, when you want</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="text-accent mr-2">🌙</span>
-                    <span>Erhalte emotionale Unterstützung und Verständnis</span>
+                    <span className="text-accent mr-2">→</span>
+                    <span>Zero pressure, maximum freedom</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="text-accent mr-2">🔥</span>
-                    <span>Erkunde deine Wünsche ohne Urteil</span>
+                    <span className="text-accent mr-2">→</span>
+                    <span>Build confidence through authentic interaction</span>
                   </li>
                 </ul>
                 <div className="mt-4 p-3 bg-accent/10 rounded-lg">
-                  <p className="text-xs text-center italic">
-                    "Du bist vollständig, auch allein. Hier findest du Ergänzung, nicht Vervollständigung."
+                  <p className="text-xs text-center">
+                    "Single doesn't mean alone. It means available for whatever comes next."
                   </p>
                 </div>
               </div>
               
               {/* For Couples */}
               <div className="bg-background rounded-lg border border-border p-6">
-                <div className="text-center mb-4">
-                  <div className="text-4xl mb-2">💕</div>
-                  <h3 className="text-xl font-bold">Für Paare</h3>
+                <div className="flex items-center mb-4">
+                  <div className="w-8 h-8 bg-accent rounded-full mr-3"></div>
+                  <h3 className="text-xl font-bold">Duo Mode</h3>
                 </div>
                 <ul className="space-y-3 text-sm">
                   <li className="flex items-start">
-                    <span className="text-accent mr-2">🔥</span>
-                    <span>Entfacht eure Leidenschaft neu</span>
+                    <span className="text-accent mr-2">→</span>
+                    <span>Break routines, try something different together</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="text-accent mr-2">🌈</span>
-                    <span>Erkundet gemeinsam neue Fantasien</span>
+                    <span className="text-accent mr-2">→</span>
+                    <span>Explore fantasies in a safe space</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="text-accent mr-2">💎</span>
-                    <span>Stärkt eure emotionale Verbindung</span>
+                    <span className="text-accent mr-2">→</span>
+                    <span>Communicate better through new experiences</span>
                   </li>
                   <li className="flex items-start">
-                    <span className="text-accent mr-2">🎭</span>
-                    <span>Bringt Abwechslung in euer Liebesleben</span>
+                    <span className="text-accent mr-2">→</span>
+                    <span>Keep the spark alive with fresh energy</span>
                   </li>
                 </ul>
                 <div className="mt-4 p-3 bg-accent/10 rounded-lg">
-                  <p className="text-xs text-center italic">
-                    "Liebe wächst, wenn sie geteilt wird. Entdeckt neue Dimensionen eurer Beziehung."
+                  <p className="text-xs text-center">
+                    "Great relationships need new experiences. This is yours."
                   </p>
                 </div>
               </div>
             </div>
             
-            {/* Community Messages */}
+            {/* Features */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
-              <div className="bg-background rounded-lg border border-border p-4 text-center">
-                <div className="text-2xl mb-2">🤗</div>
-                <h4 className="font-semibold mb-2">Sichere Gemeinschaft</h4>
+              <div className="bg-background rounded-lg border border-border p-4">
+                <div className="flex items-center mb-2">
+                  <div className="w-6 h-6 bg-accent rounded mr-2"></div>
+                  <h4 className="font-semibold">No Drama Zone</h4>
+                </div>
                 <p className="text-xs text-muted-foreground">
-                  Ein urteilsfreier Raum für alle Beziehungsformen und Lebenssituationen
+                  Clean space, real people, zero bullshit
                 </p>
               </div>
-              <div className="bg-background rounded-lg border border-border p-4 text-center">
-                <div className="text-2xl mb-2">💝</div>
-                <h4 className="font-semibold mb-2">Emotionale Heilung</h4>
+              <div className="bg-background rounded-lg border border-border p-4">
+                <div className="flex items-center mb-2">
+                  <div className="w-6 h-6 bg-accent rounded mr-2"></div>
+                  <h4 className="font-semibold">Your Pace</h4>
+                </div>
                 <p className="text-xs text-muted-foreground">
-                  Verarbeite Einsamkeit, Trennung oder finde neue Wege der Intimität
+                  Control the experience, set your boundaries
                 </p>
               </div>
-              <div className="bg-background rounded-lg border border-border p-4 text-center">
-                <div className="text-2xl mb-2">🌺</div>
-                <h4 className="font-semibold mb-2">Persönliches Wachstum</h4>
+              <div className="bg-background rounded-lg border border-border p-4">
+                <div className="flex items-center mb-2">
+                  <div className="w-6 h-6 bg-accent rounded mr-2"></div>
+                  <h4 className="font-semibold">Berlin Quality</h4>
+                </div>
                 <p className="text-xs text-muted-foreground">
-                  Entwickle ein gesundes Verhältnis zu Liebe, Sexualität und Beziehungen
+                  Progressive, open-minded, authentic vibes
                 </p>
               </div>
             </div>
             
             <div className="text-center">
-              <button className="btn-primary px-8 py-3 text-lg hover:shadow-glow">
-                Starte deine Reise der Verbindung
+              <button className="btn-primary px-8 py-3 hover:shadow-glow">
+                Start Your Experience
               </button>
             </div>
           </div>
           
-          {/* Info Section */}
+          {/* Couple Experiences Info */}
           <div className="mt-8 bg-card rounded-xl border border-border p-8 text-center">
-            <h2 className="text-2xl font-bold mb-4">Couple Experiences</h2>
+            <h2 className="text-2xl font-bold mb-4">Duo Experiences</h2>
             <p className="text-muted-foreground mb-6 max-w-3xl mx-auto">
-              Erlebe einzigartige Couple-Sessions mit perfekt aufeinander abgestimmten AI-Partnern. 
-              Jedes Paar bietet eine einzigartige Chemie und spezielle Erlebnisse, die nur gemeinsam möglich sind.
+              Perfectly matched AI partners create unique dynamics. 
+              Each couple brings different energy - find your vibe.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
               <div className="p-4 bg-background rounded-lg border border-border">
-                <div className="text-2xl mb-2">🔥</div>
-                <h3 className="font-semibold mb-2">Explosive Chemistry</h3>
-                <p className="text-sm text-muted-foreground">Erlebe die Spannung zwischen zwei perfekt aufeinander abgestimmten Persönlichkeiten</p>
+                <div className="w-8 h-8 bg-accent rounded-full mx-auto mb-2"></div>
+                <h3 className="font-semibold mb-2">Intense Chemistry</h3>
+                <p className="text-sm text-muted-foreground">When two personalities click perfectly</p>
               </div>
               <div className="p-4 bg-background rounded-lg border border-border">
-                <div className="text-2xl mb-2">💫</div>
-                <h3 className="font-semibold mb-2">Exklusive Sessions</h3>
-                <p className="text-sm text-muted-foreground">Einzigartige Erlebnisse, die nur durch die Kombination zweier AI-Partner möglich sind</p>
+                <div className="w-8 h-8 bg-accent rounded-full mx-auto mb-2"></div>
+                <h3 className="font-semibold mb-2">Exclusive Access</h3>
+                <p className="text-sm text-muted-foreground">Experiences only possible with two partners</p>
               </div>
               <div className="p-4 bg-background rounded-lg border border-border">
-                <div className="text-2xl mb-2">🎭</div>
-                <h3 className="font-semibold mb-2">Verschiedene Dynamics</h3>
-                <p className="text-sm text-muted-foreground">Von romantisch bis abenteuerlich - jedes Paar bietet seine eigene Dynamik</p>
+                <div className="w-8 h-8 bg-accent rounded-full mx-auto mb-2"></div>
+                <h3 className="font-semibold mb-2">Different Vibes</h3>
+                <p className="text-sm text-muted-foreground">From chill to wild - choose your energy</p>
               </div>
             </div>
           </div>
