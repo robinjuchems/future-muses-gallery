@@ -1,12 +1,12 @@
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 
-// Import men images - Hollywood-style attractive men
-import manAlexander from '@/assets/man-alexander-v2.jpg';
-import manMaximilian from '@/assets/man-maximilian-v2.jpg';
-import manDaniel from '@/assets/man-daniel-v2.jpg';
-import manLuca from '@/assets/man-luca-v2.jpg';
-import manNicolas from '@/assets/man-nicolas-v2.jpg';
+// Import men images - diverse and attractive
+import manAlexander from '@/assets/man-alexander-v3.jpg';
+import manMaximilian from '@/assets/man-maximilian-v3.jpg';
+import manDaniel from '@/assets/man-daniel-v3.jpg';
+import manLuca from '@/assets/man-luca-v3.jpg';
+import manNicolas from '@/assets/man-nicolas-v3.jpg';
 import manRyan from '@/assets/man-ryan-v2.jpg';
 import manSebastian from '@/assets/man-sebastian-v2.jpg';
 

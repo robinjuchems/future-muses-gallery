@@ -1,13 +1,13 @@
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 
-// Import muse images
-import museAria from '@/assets/muse-aria.jpg';
-import museNova from '@/assets/muse-nova.jpg';
-import museZara from '@/assets/muse-zara.jpg';
+// Import muse images - diverse and attractive
+import museAria from '@/assets/muse-aria-v2.jpg';
+import museNova from '@/assets/muse-nova-v2.jpg';
+import museZara from '@/assets/muse-zara-v2.jpg';
 import lovabellHero from '@/assets/lovabell-hero.jpg';
-import museLuna from '@/assets/muse-luna.jpg';
-import museElena from '@/assets/muse-elena.jpg';
+import museLuna from '@/assets/muse-luna-v2.jpg';
+import museElena from '@/assets/muse-elena-v2.jpg';
 import museRuby from '@/assets/muse-ruby.jpg';
 import museSophia from '@/assets/muse-sophia.jpg';
 import museAmara from '@/assets/muse-amara.jpg';
