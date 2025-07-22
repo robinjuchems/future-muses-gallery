@@ -62,37 +62,42 @@ const Profile = () => {
       <div className="pt-20 pb-8">
         <div className="max-w-4xl mx-auto px-4">
           {/* Profile Header */}
-          <div className="bg-card rounded-xl border border-border p-8 mb-8">
+          <div className="bg-gradient-to-r from-card to-secondary rounded-xl border border-border p-8 mb-8 shadow-elegant">
             <div className="flex items-center space-x-6">
-              <div className="w-20 h-20 bg-gradient-to-br from-accent to-primary rounded-full flex items-center justify-center">
-                <User className="w-10 h-10 text-white" />
+              <div className="relative">
+                <div className="absolute inset-0 bg-gradient-to-r from-accent to-accent-hover rounded-full blur-lg opacity-30"></div>
+                <div className="relative w-20 h-20 bg-gradient-to-br from-accent to-accent-hover rounded-full flex items-center justify-center">
+                  <User className="w-10 h-10 text-white" />
+                </div>
               </div>
               <div>
-                <h1 className="text-3xl font-bold mb-2">{userStats.name}</h1>
-                <p className="text-muted-foreground">Mitglied seit {userStats.joinedDate}</p>
+                <h1 className="text-3xl font-bold mb-2 bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+                  {userStats.name}
+                </h1>
+                <p className="text-muted-foreground">Member since {userStats.joinedDate}</p>
               </div>
             </div>
             
             <div className="grid grid-cols-2 md:grid-cols-5 gap-4 mt-8">
-              <div className="text-center">
+              <div className="text-center bg-background/50 rounded-lg p-4 border border-border hover:border-accent transition-colors">
                 <div className="text-2xl font-bold text-accent">{userStats.activeSubscriptions}</div>
-                <div className="text-sm text-muted-foreground">Abonnements</div>
+                <div className="text-sm text-muted-foreground uppercase tracking-wide">Subscriptions</div>
               </div>
-              <div className="text-center">
+              <div className="text-center bg-background/50 rounded-lg p-4 border border-border hover:border-accent transition-colors">
                 <div className="text-2xl font-bold text-accent">{userStats.favoriteMessages}</div>
-                <div className="text-sm text-muted-foreground">Favoriten</div>
+                <div className="text-sm text-muted-foreground uppercase tracking-wide">Favorites</div>
               </div>
-              <div className="text-center">
+              <div className="text-center bg-background/50 rounded-lg p-4 border border-border hover:border-accent transition-colors">
                 <div className="text-2xl font-bold text-accent">{userStats.totalSpent}</div>
-                <div className="text-sm text-muted-foreground">Ausgegeben</div>
+                <div className="text-sm text-muted-foreground uppercase tracking-wide">Spent</div>
               </div>
-              <div className="text-center">
+              <div className="text-center bg-background/50 rounded-lg p-4 border border-border hover:border-accent transition-colors">
                 <div className="text-2xl font-bold text-accent">234</div>
-                <div className="text-sm text-muted-foreground">Nachrichten</div>
+                <div className="text-sm text-muted-foreground uppercase tracking-wide">Messages</div>
               </div>
-              <div className="text-center">
+              <div className="text-center bg-background/50 rounded-lg p-4 border border-border hover:border-accent transition-colors">
                 <div className="text-2xl font-bold text-accent">12</div>
-                <div className="text-sm text-muted-foreground">Tage aktiv</div>
+                <div className="text-sm text-muted-foreground uppercase tracking-wide">Active Days</div>
               </div>
             </div>
           </div>
