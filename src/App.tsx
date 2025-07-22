@@ -6,6 +6,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Index from "./pages/Index";
 import Muses from "./pages/Muses";
 import Men from "./pages/Men";
+import Couples from "./pages/Couples";
 import Explore from "./pages/Explore";
 import Premium from "./pages/Premium";
 import Profile from "./pages/Profile";
@@ -23,6 +24,7 @@ const App = () => (
           <Route path="/" element={<Index />} />
           <Route path="/muses" element={<Muses />} />
           <Route path="/men" element={<Men />} />
+          <Route path="/couples" element={<Couples />} />
           <Route path="/explore" element={<Explore />} />
           <Route path="/premium" element={<Premium />} />
           <Route path="/profile" element={<Profile />} />

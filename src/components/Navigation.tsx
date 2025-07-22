@@ -39,6 +39,12 @@ const Navigation = () => {
               GENTLEMEN
             </Link>
             <Link 
+              to="/couples" 
+              className={`nav-link px-4 py-2 rounded-lg transition-all duration-300 hover:bg-accent/10 hover:text-accent hover:shadow-glow ${location.pathname === '/couples' ? 'text-accent bg-accent/10' : ''}`}
+            >
+              COUPLES
+            </Link>
+            <Link 
               to="/explore" 
               className={`nav-link px-4 py-2 rounded-lg transition-all duration-300 hover:bg-accent/10 hover:text-accent hover:shadow-glow ${location.pathname === '/explore' ? 'text-accent bg-accent/10' : ''}`}
             >
@@ -85,6 +91,7 @@ const Navigation = () => {
               <Link to="/" className={`block px-3 py-2 nav-link ${location.pathname === '/' ? 'text-accent' : ''}`}>Home</Link>
               <Link to="/muses" className={`block px-3 py-2 nav-link ${location.pathname === '/muses' ? 'text-accent' : ''}`}>MUSES</Link>
               <Link to="/men" className={`block px-3 py-2 nav-link ${location.pathname === '/men' ? 'text-accent' : ''}`}>GENTLEMEN</Link>
+              <Link to="/couples" className={`block px-3 py-2 nav-link ${location.pathname === '/couples' ? 'text-accent' : ''}`}>COUPLES</Link>
               <Link to="/explore" className={`block px-3 py-2 nav-link ${location.pathname === '/explore' ? 'text-accent' : ''}`}>Explore</Link>
               <Link to="/premium" className={`block px-3 py-2 nav-link ${location.pathname === '/premium' ? 'text-accent' : ''}`}>Premium</Link>
               <div className="border-t border-border mt-4 pt-4">
