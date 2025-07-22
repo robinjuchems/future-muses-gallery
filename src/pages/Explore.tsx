@@ -1,6 +1,7 @@
+import { useState } from 'react';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
-import { Search, Filter, TrendingUp, Star, Clock } from 'lucide-react';
+import { Search, Filter, TrendingUp, Star, Clock, X } from 'lucide-react';
 
 // Import muse images
 import lovabellHero from '@/assets/lovabell-hero.jpg';
@@ -9,6 +10,11 @@ import museNova from '@/assets/muse-nova.jpg';
 import museZara from '@/assets/muse-zara.jpg';
 
 const Explore = () => {
+  const [showFilters, setShowFilters] = useState(false);
+  const [selectedCategory, setSelectedCategory] = useState<string>('');
+  const [selectedType, setSelectedType] = useState<string>('');
+  const [searchTerm, setSearchTerm] = useState('');
+
   const trendingContent = [
     {
       id: 1,
@@ -16,6 +22,7 @@ const Explore = () => {
       avatar: lovabellHero,
       content: "Exclusive behind-the-scenes content from today's photoshoot 🔥",
       type: "Premium Photo Set",
+      category: "Fotografie",
       likes: 1284,
       views: 8934
     },
@@ -25,6 +32,7 @@ const Explore = () => {
       avatar: museNova,
       content: "30-minute guided meditation for better sleep and dreams",
       type: "Audio Experience",
+      category: "Wellness",
       likes: 892,
       views: 5432
     },
@@ -34,19 +42,51 @@ const Explore = () => {
       avatar: museAria,
       content: "Philosophy Thursday: The nature of digital consciousness",
       type: "Discussion Thread",
+      category: "Philosophie",
       likes: 634,
       views: 3421
+    },
+    {
+      id: 4,
+      muse: "Lovabell & Nova",
+      avatar: lovabellHero,
+      content: "Gemeinsame Session: Entspannung und Intimität vereint",
+      type: "Couple Experience",
+      category: "Pärchen",
+      likes: 2156,
+      views: 12543
     }
   ];
 
   const categories = [
-    { name: "Fotografie", count: 1247, icon: "📸" },
-    { name: "Wellness", count: 892, icon: "🧘" },
-    { name: "Chat", count: 2134, icon: "💬" },
-    { name: "Audio", count: 567, icon: "🎧" },
-    { name: "Gaming", count: 423, icon: "🎮" },
-    { name: "Philosophie", count: 298, icon: "💭" }
+    { name: "Alle", count: 4512, icon: "🌟", value: "" },
+    { name: "Fotografie", count: 1247, icon: "📸", value: "Fotografie" },
+    { name: "Wellness", count: 892, icon: "🧘", value: "Wellness" },
+    { name: "Chat", count: 2134, icon: "💬", value: "Chat" },
+    { name: "Audio", count: 567, icon: "🎧", value: "Audio" },
+    { name: "Gaming", count: 423, icon: "🎮", value: "Gaming" },
+    { name: "Philosophie", count: 298, icon: "💭", value: "Philosophie" },
+    { name: "Pärchen", count: 156, icon: "💑", value: "Pärchen" }
   ];
+
+  const contentTypes = [
+    { name: "Alle Typen", value: "" },
+    { name: "Premium Photo Set", value: "Premium Photo Set" },
+    { name: "Audio Experience", value: "Audio Experience" },
+    { name: "Discussion Thread", value: "Discussion Thread" },
+    { name: "Couple Experience", value: "Couple Experience" },
+    { name: "Live Stream", value: "Live Stream" },
+    { name: "Video Call", value: "Video Call" }
+  ];
+
+  const filteredContent = trendingContent.filter(content => {
+    const matchesSearch = content.content.toLowerCase().includes(searchTerm.toLowerCase()) ||
+                         content.muse.toLowerCase().includes(searchTerm.toLowerCase());
+    const matchesCategory = !selectedCategory || content.category === selectedCategory;
+    const matchesType = !selectedType || content.type === selectedType;
+    
+    return matchesSearch && matchesCategory && matchesType;
+  });
 
   const featuredMuses = [
     {
@@ -99,14 +139,91 @@ const Explore = () => {
                 <input
                   type="text"
                   placeholder="Nach Muses oder Inhalten suchen..."
+                  value={searchTerm}
+                  onChange={(e) => setSearchTerm(e.target.value)}
                   className="w-full pl-10 pr-4 py-3 bg-background border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-accent"
                 />
               </div>
-              <button className="btn-outline px-6">
+              <button 
+                onClick={() => setShowFilters(!showFilters)}
+                className={`btn-outline px-6 ${showFilters ? 'bg-accent text-accent-foreground' : ''}`}
+              >
                 <Filter className="w-5 h-5 mr-2" />
                 Filter
               </button>
             </div>
+            
+            {/* Filter Panel */}
+            {showFilters && (
+              <div className="mt-6 pt-6 border-t border-border">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div>
+                    <h3 className="font-semibold mb-3">Kategorie</h3>
+                    <div className="grid grid-cols-2 gap-2">
+                      {categories.map((category) => (
+                        <button
+                          key={category.value}
+                          onClick={() => setSelectedCategory(category.value)}
+                          className={`text-left p-2 rounded-lg border transition-colors ${
+                            selectedCategory === category.value
+                              ? 'bg-accent text-accent-foreground border-accent'
+                              : 'bg-background border-border hover:border-accent'
+                          }`}
+                        >
+                          <span className="mr-2">{category.icon}</span>
+                          {category.name}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                  
+                  <div>
+                    <h3 className="font-semibold mb-3">Content-Typ</h3>
+                    <select
+                      value={selectedType}
+                      onChange={(e) => setSelectedType(e.target.value)}
+                      className="w-full p-3 bg-background border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-accent"
+                    >
+                      {contentTypes.map((type) => (
+                        <option key={type.value} value={type.value}>
+                          {type.name}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                </div>
+                
+                {/* Active Filters */}
+                {(selectedCategory || selectedType || searchTerm) && (
+                  <div className="mt-4 flex flex-wrap gap-2">
+                    {searchTerm && (
+                      <span className="bg-accent/20 text-accent px-3 py-1 rounded-full text-sm flex items-center">
+                        Suche: "{searchTerm}"
+                        <button onClick={() => setSearchTerm('')} className="ml-2">
+                          <X className="w-3 h-3" />
+                        </button>
+                      </span>
+                    )}
+                    {selectedCategory && (
+                      <span className="bg-accent/20 text-accent px-3 py-1 rounded-full text-sm flex items-center">
+                        {categories.find(c => c.value === selectedCategory)?.name}
+                        <button onClick={() => setSelectedCategory('')} className="ml-2">
+                          <X className="w-3 h-3" />
+                        </button>
+                      </span>
+                    )}
+                    {selectedType && (
+                      <span className="bg-accent/20 text-accent px-3 py-1 rounded-full text-sm flex items-center">
+                        {selectedType}
+                        <button onClick={() => setSelectedType('')} className="ml-2">
+                          <X className="w-3 h-3" />
+                        </button>
+                      </span>
+                    )}
+                  </div>
+                )}
+              </div>
+            )}
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
@@ -114,13 +231,18 @@ const Explore = () => {
             <div className="lg:col-span-2 space-y-8">
               {/* Trending Content */}
               <div className="bg-card rounded-xl border border-border p-6">
-                <div className="flex items-center mb-6">
-                  <TrendingUp className="w-6 h-6 text-accent mr-3" />
-                  <h2 className="text-xl font-bold">Im Trend</h2>
+                <div className="flex items-center justify-between mb-6">
+                  <div className="flex items-center">
+                    <TrendingUp className="w-6 h-6 text-accent mr-3" />
+                    <h2 className="text-xl font-bold">Im Trend</h2>
+                  </div>
+                  <span className="text-sm text-muted-foreground">
+                    {filteredContent.length} Ergebnisse
+                  </span>
                 </div>
                 
                 <div className="space-y-6">
-                  {trendingContent.map((content) => (
+                  {filteredContent.map((content) => (
                     <div key={content.id} className="flex items-start space-x-4 p-4 bg-background rounded-lg border border-border hover:border-accent transition-colors cursor-pointer">
                       <img 
                         src={content.avatar} 
