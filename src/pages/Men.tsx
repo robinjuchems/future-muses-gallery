@@ -1,14 +1,14 @@
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 
-// Import men images
-import manAlexander from '@/assets/man-alexander.jpg';
-import manMaximilian from '@/assets/man-maximilian.jpg';
-import manDaniel from '@/assets/man-daniel.jpg';
-import manLuca from '@/assets/man-luca.jpg';
-import manNicolas from '@/assets/man-nicolas.jpg';
-import manRyan from '@/assets/man-ryan.jpg';
-import manSebastian from '@/assets/man-sebastian.jpg';
+// Import men images - Hollywood-style attractive men
+import manAlexander from '@/assets/man-alexander-v2.jpg';
+import manMaximilian from '@/assets/man-maximilian-v2.jpg';
+import manDaniel from '@/assets/man-daniel-v2.jpg';
+import manLuca from '@/assets/man-luca-v2.jpg';
+import manNicolas from '@/assets/man-nicolas-v2.jpg';
+import manRyan from '@/assets/man-ryan-v2.jpg';
+import manSebastian from '@/assets/man-sebastian-v2.jpg';
 
 const Men = () => {
   const men = [
@@ -16,49 +16,49 @@ const Men = () => {
       id: 1,
       name: "Alexander",
       avatar: manAlexander,
-      description: "Charismatischer Unternehmer mit Leidenschaft für tiefe Gespräche und Abenteuer.",
-      followers: "98K",
-      posts: 542,
+      description: "CEO & Visionär. Perfekte Mischung aus Intelligenz und Charisma. Erobere mit mir die Geschäftswelt.",
+      followers: "245K",
+      posts: 892,
       isSubscribed: false,
-      subscriptionPrice: 16.99
+      subscriptionPrice: 24.99
     },
     {
       id: 2,
       name: "Maximilian",
       avatar: manMaximilian,
-      description: "Fitness-Coach und Motivationstrainer. Verwandle dein Leben mit Positivität.",
-      followers: "134K",
-      posts: 867,
+      description: "Personal Trainer der A-Promis. Bringe deinen Körper und Geist auf das nächste Level.",
+      followers: "189K",
+      posts: 1203,
       isSubscribed: true,
-      subscriptionPrice: 22.99
+      subscriptionPrice: 29.99
     },
     {
       id: 3,
       name: "Daniel",
       avatar: manDaniel,
-      description: "Tech-Innovator und Gaming-Enthusiast. Erkunde die digitale Zukunft zusammen.",
-      followers: "76K",
-      posts: 398,
+      description: "Tech-Genius & Gaming-Profi. Lass uns gemeinsam die digitale Zukunft gestalten.",
+      followers: "156K",
+      posts: 743,
       isSubscribed: false,
-      subscriptionPrice: 14.99
+      subscriptionPrice: 19.99
     },
     {
       id: 4,
       name: "Luca",
       avatar: manLuca,
-      description: "Künstler und Philosoph. Kreative Gespräche über Leben und Bedeutung.",
-      followers: "112K",
-      posts: 623,
+      description: "Künstlerseele mit Tiefgang. Philosophische Gespräche über Kunst, Leben und Leidenschaft.",
+      followers: "134K",
+      posts: 567,
       isSubscribed: false,
-      subscriptionPrice: 18.99
+      subscriptionPrice: 22.99
     },
     {
       id: 5,
       name: "Nicolas",
       avatar: manNicolas,
-      description: "Abenteurer und Reiseenthusiast. Entdecke die Welt gemeinsam mit mir.",
-      followers: "89K",
-      posts: 445,
+      description: "Weltenbummler & Abenteurer. Entdecke mit mir die schönsten Orte dieser Welt.",
+      followers: "167K",
+      posts: 834,
       isSubscribed: false,
       subscriptionPrice: 0
     },
@@ -66,9 +66,9 @@ const Men = () => {
       id: 6,
       name: "Ryan",
       avatar: manRyan,
-      description: "Musiker und Songwriter. Lass uns schöne Melodien und Erinnerungen kreieren.",
-      followers: "156K",
-      posts: 789,
+      description: "Musiker & Songwriter. Lass mich dir die perfekte Melodie für dein Herz komponieren.",
+      followers: "298K",
+      posts: 1124,
       isSubscribed: false,
       subscriptionPrice: 0
     },
@@ -76,9 +76,9 @@ const Men = () => {
       id: 7,
       name: "Sebastian",
       avatar: manSebastian,
-      description: "Koch und Kulinarik-Experte. Würze dein Leben mit Leidenschaft und Geschmack.",
-      followers: "67K",
-      posts: 234,
+      description: "Michelin-Sterne-Koch. Verwöhne deine Sinne mit kulinarischen Meisterwerken.",
+      followers: "112K",
+      posts: 456,
       isSubscribed: false,
       subscriptionPrice: 0
     }
