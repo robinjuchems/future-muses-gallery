@@ -4,7 +4,7 @@
 
 /* FUTURE Platform Design System - 032c & Aeyde Inspired Aesthetic */
 
-@import url('https://fonts.googleapis.com/css2?family=Futura:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Ink+Free:wght@400&family=Inter:wght@300;400;500;600;700&display=swap');
 
 @layer base {
   :root {
@@ -109,19 +109,19 @@
   }
 
   body {
-    @apply bg-background text-foreground font-futura antialiased;
+    @apply bg-background text-foreground font-ink antialiased;
   }
 }
 
 @layer components {
   /* FUTURE Brand Typography */
   .future-logo {
-    @apply font-futura font-bold uppercase tracking-wider text-primary;
+    @apply font-ink font-bold uppercase tracking-wider text-primary;
   }
   
   /* Luxury Button Variants */
   .btn-luxury {
-    @apply inline-flex items-center justify-center px-6 py-3 font-futura font-medium text-sm uppercase tracking-wider border-0 rounded-sm transition-all duration-300 hover:transform hover:-translate-y-0.5;
+    @apply inline-flex items-center justify-center px-6 py-3 font-ink font-medium text-sm uppercase tracking-wider border-0 rounded-sm transition-all duration-300 hover:transform hover:-translate-y-0.5;
   }
   
   .btn-primary {
@@ -143,7 +143,7 @@
   
   /* Navigation */
   .nav-link {
-    @apply font-futura font-medium text-sm uppercase tracking-wider text-muted-foreground hover:text-accent transition-colors duration-300 relative;
+    @apply font-ink font-medium text-sm uppercase tracking-wider text-muted-foreground hover:text-accent transition-colors duration-300 relative;
   }
   
   .nav-link::after {
@@ -170,15 +170,15 @@
   
   /* Text Styles */
   .text-luxury {
-    @apply font-futura font-light text-muted-foreground leading-relaxed;
+    @apply font-ink font-light text-muted-foreground leading-relaxed;
   }
   
   .heading-primary {
-    @apply font-futura font-bold text-4xl md:text-5xl lg:text-6xl text-primary leading-tight;
+    @apply font-ink font-bold text-4xl md:text-5xl lg:text-6xl text-primary leading-tight;
   }
   
   .heading-secondary {
-    @apply font-futura font-semibold text-2xl md:text-3xl text-primary leading-tight;
+    @apply font-ink font-semibold text-2xl md:text-3xl text-primary leading-tight;
   }
   
   /* Animations */

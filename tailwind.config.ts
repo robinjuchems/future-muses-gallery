@@ -19,7 +19,8 @@ export default {
 		},
 		extend: {
 			fontFamily: {
-				futura: ['Futura', 'Helvetica Neue', 'Arial', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'sans-serif'],
+				ink: ['Ink Free', 'cursive'],
+				inter: ['Inter', 'sans-serif'],
 			},
 			colors: {
 				border: 'hsl(var(--border))',
