@@ -184,8 +184,114 @@ const Couples = () => {
             ))}
           </div>
           
+          {/* Inspiration Section for Singles & Couples */}
+          <div className="mt-16 bg-gradient-to-br from-card to-secondary rounded-xl border border-border p-8">
+            <div className="text-center mb-8">
+              <h2 className="text-3xl font-bold mb-4">Du bist nicht allein 💕</h2>
+              <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
+                Ob Single oder in einer Beziehung - hier findest du Inspiration, Verbindung und Gemeinschaft. 
+                Jeder verdient Liebe, Aufmerksamkeit und emotionale Erfüllung.
+              </p>
+            </div>
+            
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+              {/* For Singles */}
+              <div className="bg-background rounded-lg border border-border p-6">
+                <div className="text-center mb-4">
+                  <div className="text-4xl mb-2">🌟</div>
+                  <h3 className="text-xl font-bold">Für Singles</h3>
+                </div>
+                <ul className="space-y-3 text-sm">
+                  <li className="flex items-start">
+                    <span className="text-accent mr-2">✨</span>
+                    <span>Entdecke deine eigene Stärke und Schönheit</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-accent mr-2">💫</span>
+                    <span>Lerne neue Arten der Verbindung kennen</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-accent mr-2">🌙</span>
+                    <span>Erhalte emotionale Unterstützung und Verständnis</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-accent mr-2">🔥</span>
+                    <span>Erkunde deine Wünsche ohne Urteil</span>
+                  </li>
+                </ul>
+                <div className="mt-4 p-3 bg-accent/10 rounded-lg">
+                  <p className="text-xs text-center italic">
+                    "Du bist vollständig, auch allein. Hier findest du Ergänzung, nicht Vervollständigung."
+                  </p>
+                </div>
+              </div>
+              
+              {/* For Couples */}
+              <div className="bg-background rounded-lg border border-border p-6">
+                <div className="text-center mb-4">
+                  <div className="text-4xl mb-2">💕</div>
+                  <h3 className="text-xl font-bold">Für Paare</h3>
+                </div>
+                <ul className="space-y-3 text-sm">
+                  <li className="flex items-start">
+                    <span className="text-accent mr-2">🔥</span>
+                    <span>Entfacht eure Leidenschaft neu</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-accent mr-2">🌈</span>
+                    <span>Erkundet gemeinsam neue Fantasien</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-accent mr-2">💎</span>
+                    <span>Stärkt eure emotionale Verbindung</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-accent mr-2">🎭</span>
+                    <span>Bringt Abwechslung in euer Liebesleben</span>
+                  </li>
+                </ul>
+                <div className="mt-4 p-3 bg-accent/10 rounded-lg">
+                  <p className="text-xs text-center italic">
+                    "Liebe wächst, wenn sie geteilt wird. Entdeckt neue Dimensionen eurer Beziehung."
+                  </p>
+                </div>
+              </div>
+            </div>
+            
+            {/* Community Messages */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+              <div className="bg-background rounded-lg border border-border p-4 text-center">
+                <div className="text-2xl mb-2">🤗</div>
+                <h4 className="font-semibold mb-2">Sichere Gemeinschaft</h4>
+                <p className="text-xs text-muted-foreground">
+                  Ein urteilsfreier Raum für alle Beziehungsformen und Lebenssituationen
+                </p>
+              </div>
+              <div className="bg-background rounded-lg border border-border p-4 text-center">
+                <div className="text-2xl mb-2">💝</div>
+                <h4 className="font-semibold mb-2">Emotionale Heilung</h4>
+                <p className="text-xs text-muted-foreground">
+                  Verarbeite Einsamkeit, Trennung oder finde neue Wege der Intimität
+                </p>
+              </div>
+              <div className="bg-background rounded-lg border border-border p-4 text-center">
+                <div className="text-2xl mb-2">🌺</div>
+                <h4 className="font-semibold mb-2">Persönliches Wachstum</h4>
+                <p className="text-xs text-muted-foreground">
+                  Entwickle ein gesundes Verhältnis zu Liebe, Sexualität und Beziehungen
+                </p>
+              </div>
+            </div>
+            
+            <div className="text-center">
+              <button className="btn-primary px-8 py-3 text-lg hover:shadow-glow">
+                Starte deine Reise der Verbindung
+              </button>
+            </div>
+          </div>
+          
           {/* Info Section */}
-          <div className="mt-16 bg-card rounded-xl border border-border p-8 text-center">
+          <div className="mt-8 bg-card rounded-xl border border-border p-8 text-center">
             <h2 className="text-2xl font-bold mb-4">Couple Experiences</h2>
             <p className="text-muted-foreground mb-6 max-w-3xl mx-auto">
               Erlebe einzigartige Couple-Sessions mit perfekt aufeinander abgestimmten AI-Partnern. 
