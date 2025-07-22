@@ -61,7 +61,7 @@ const Muses = () => {
           {/* Header */}
           <div className="text-center mb-12">
             <h1 className="future-logo text-5xl mb-4">MUSES</h1>
-            <p className="text-muted-foreground text-lg">Discover your perfect AI companion</p>
+            <p className="text-muted-foreground text-lg">Find your creative inspiration with AI Muses</p>
           </div>
 
           {/* Muses Grid */}
