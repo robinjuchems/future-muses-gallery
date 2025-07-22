@@ -66,41 +66,65 @@ const Muses = () => {
 
           {/* Muses Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-            {muses.map((muse) => (
-              <div key={muse.id} className="bg-card rounded-xl border border-border p-6 hover:border-accent transition-colors">
+            {muses.map((muse, index) => (
+              <div 
+                key={muse.id} 
+                className="group relative bg-gradient-to-br from-card to-secondary rounded-xl border border-border p-6 hover:border-accent transition-all duration-500 hover:shadow-glow hover:-translate-y-2"
+                style={{
+                  boxShadow: 'var(--shadow-card)',
+                  animationDelay: `${index * 0.1}s`
+                }}
+              >
+                {/* Status Badge */}
+                {muse.isSubscribed && (
+                  <div className="absolute top-4 right-4 bg-accent text-accent-foreground text-xs px-2 py-1 rounded-full font-medium">
+                    SUBSCRIBED
+                  </div>
+                )}
+                
                 <div className="text-center">
-                  <img 
-                    src={muse.avatar} 
-                    alt={muse.name}
-                    className="w-24 h-24 rounded-full object-cover mx-auto mb-4"
-                  />
-                  <h3 className="text-xl font-bold mb-2">{muse.name}</h3>
-                  <p className="text-muted-foreground text-sm mb-4">{muse.description}</p>
+                  {/* Avatar with Glow Effect */}
+                  <div className="relative mb-6">
+                    <div className="absolute inset-0 bg-gradient-to-r from-accent to-accent-hover rounded-full blur-lg opacity-20 group-hover:opacity-40 transition-opacity duration-500"></div>
+                    <img 
+                      src={muse.avatar} 
+                      alt={muse.name}
+                      className="relative w-24 h-24 rounded-full object-cover mx-auto border-2 border-border group-hover:border-accent transition-colors duration-300"
+                    />
+                  </div>
                   
-                  <div className="flex justify-center space-x-6 mb-4 text-sm">
+                  <h3 className="text-xl font-bold mb-3 text-primary group-hover:text-accent transition-colors duration-300">{muse.name}</h3>
+                  <p className="text-muted-foreground text-sm mb-6 leading-relaxed">{muse.description}</p>
+                  
+                  {/* Stats */}
+                  <div className="flex justify-center space-x-8 mb-6">
                     <div className="text-center">
-                      <div className="font-bold text-accent">{muse.followers}</div>
-                      <div className="text-muted-foreground">Follower</div>
+                      <div className="font-bold text-lg text-accent">{muse.followers}</div>
+                      <div className="text-muted-foreground text-xs uppercase tracking-wider">Followers</div>
                     </div>
                     <div className="text-center">
-                      <div className="font-bold text-accent">{muse.posts}</div>
-                      <div className="text-muted-foreground">Posts</div>
+                      <div className="font-bold text-lg text-accent">{muse.posts}</div>
+                      <div className="text-muted-foreground text-xs uppercase tracking-wider">Posts</div>
                     </div>
                   </div>
                   
-                  {muse.isSubscribed ? (
-                    <button className="w-full btn-outline mb-2">
-                      Abonniert ✓
+                  {/* Action Buttons */}
+                  <div className="space-y-3">
+                    {muse.isSubscribed ? (
+                      <button className="w-full btn-outline">
+                        <span className="mr-2">✓</span>
+                        SUBSCRIBED
+                      </button>
+                    ) : (
+                      <button className="w-full btn-primary group-hover:shadow-lg">
+                        SUBSCRIBE ${muse.subscriptionPrice}/month
+                      </button>
+                    )}
+                    
+                    <button className="w-full btn-outline text-sm hover:bg-accent hover:text-accent-foreground">
+                      VIEW PROFILE
                     </button>
-                  ) : (
-                    <button className="w-full btn-primary mb-2">
-                      Abonnieren €{muse.subscriptionPrice}/Monat
-                    </button>
-                  )}
-                  
-                  <button className="w-full btn-outline text-sm">
-                    Profil anzeigen
-                  </button>
+                  </div>
                 </div>
               </div>
             ))}
