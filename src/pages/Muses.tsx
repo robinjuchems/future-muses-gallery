@@ -11,6 +11,7 @@ import museElena from '@/assets/muse-elena-v2.jpg';
 import museRuby from '@/assets/muse-ruby.jpg';
 import museSophia from '@/assets/muse-sophia.jpg';
 import museAmara from '@/assets/muse-amara.jpg';
+import musePriya from '@/assets/muse-priya.jpg';
 
 const Muses = () => {
   const muses = [
@@ -103,6 +104,16 @@ const Muses = () => {
       posts: 789,
       isSubscribed: false,
       subscriptionPrice: 21.99
+    },
+    {
+      id: 10,
+      name: "Priya",
+      avatar: musePriya,
+      description: "Spirituelle Schönheit mit Weisheit des Ostens. Meditation, Yoga und tiefe Verbindung.",
+      followers: "167K",
+      posts: 892,
+      isSubscribed: false,
+      subscriptionPrice: 19.99
     }
   ];
 

@@ -9,6 +9,7 @@ import manLuca from '@/assets/man-luca-v3.jpg';
 import manNicolas from '@/assets/man-nicolas-v3.jpg';
 import manRyan from '@/assets/man-ryan-v2.jpg';
 import manSebastian from '@/assets/man-sebastian-v2.jpg';
+import manErik from '@/assets/man-erik.jpg';
 
 const Men = () => {
   const men = [
@@ -81,6 +82,16 @@ const Men = () => {
       posts: 456,
       isSubscribed: false,
       subscriptionPrice: 0
+    },
+    {
+      id: 8,
+      name: "Erik",
+      avatar: manErik,
+      description: "Skandinavischer Architekt und Designer. Nordische Eleganz trifft auf moderne Kreativität.",
+      followers: "201K",
+      posts: 734,
+      isSubscribed: false,
+      subscriptionPrice: 23.99
     }
   ];
 
