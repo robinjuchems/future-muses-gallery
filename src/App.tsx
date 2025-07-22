@@ -5,6 +5,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Index from "./pages/Index";
 import Muses from "./pages/Muses";
+import Men from "./pages/Men";
 import Explore from "./pages/Explore";
 import Premium from "./pages/Premium";
 import Profile from "./pages/Profile";
@@ -21,6 +22,7 @@ const App = () => (
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/muses" element={<Muses />} />
+          <Route path="/men" element={<Men />} />
           <Route path="/explore" element={<Explore />} />
           <Route path="/premium" element={<Premium />} />
           <Route path="/profile" element={<Profile />} />
