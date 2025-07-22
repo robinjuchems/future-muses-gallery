@@ -121,7 +121,7 @@ const Index = () => {
         
         <div className="relative max-w-4xl mx-auto px-4 text-center">
           <div className="mb-8">
-            <h1 className="future-logo text-6xl md:text-7xl mb-6 bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent animate-fade-in">
+            <h1 className="future-logo text-6xl md:text-7xl mb-6 text-primary animate-fade-in">
               FUTURE
             </h1>
             <p className="text-xl md:text-2xl text-muted-foreground mb-8 leading-relaxed max-w-2xl mx-auto">
