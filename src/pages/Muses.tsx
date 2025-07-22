@@ -7,6 +7,9 @@ import museAria from '@/assets/muse-aria.jpg';
 import museNova from '@/assets/muse-nova.jpg';
 import museZara from '@/assets/muse-zara.jpg';
 import lovabellHero from '@/assets/lovabell-hero.jpg';
+import museLuna from '@/assets/muse-luna.jpg';
+import museElena from '@/assets/muse-elena.jpg';
+import museRuby from '@/assets/muse-ruby.jpg';
 
 const Muses = () => {
   const muses = [
@@ -49,6 +52,36 @@ const Muses = () => {
       posts: 456,
       isSubscribed: false,
       subscriptionPrice: 12.99
+    },
+    {
+      id: 5,
+      name: "Luna",
+      avatar: museLuna,
+      description: "Tech goddess and gaming enthusiast. Join me in digital adventures.",
+      followers: "92K",
+      posts: 721,
+      isSubscribed: false,
+      subscriptionPrice: 0
+    },
+    {
+      id: 6,
+      name: "Elena",
+      avatar: museElena,
+      description: "Artist and creative soul. Inspiring conversations about art and life.",
+      followers: "104K",
+      posts: 589,
+      isSubscribed: false,
+      subscriptionPrice: 0
+    },
+    {
+      id: 7,
+      name: "Ruby",
+      avatar: museRuby,
+      description: "Fitness coach and lifestyle mentor. Transform your body and mind.",
+      followers: "67K",
+      posts: 334,
+      isSubscribed: false,
+      subscriptionPrice: 0
     }
   ];
 
@@ -117,7 +150,7 @@ const Muses = () => {
                       </button>
                     ) : (
                       <button className="w-full btn-primary group-hover:shadow-lg">
-                        SUBSCRIBE ${muse.subscriptionPrice}/month
+                        {muse.subscriptionPrice === 0 ? 'FREE' : `SUBSCRIBE $${muse.subscriptionPrice}/month`}
                       </button>
                     )}
                     

@@ -78,7 +78,7 @@ const Profile = () => {
               </div>
             </div>
             
-            <div className="grid grid-cols-2 md:grid-cols-5 gap-4 mt-8">
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
               <div className="text-center bg-background/50 rounded-lg p-4 border border-border hover:border-accent transition-colors">
                 <div className="text-2xl font-bold text-accent">{userStats.activeSubscriptions}</div>
                 <div className="text-sm text-muted-foreground uppercase tracking-wide">Subscriptions</div>
@@ -86,10 +86,6 @@ const Profile = () => {
               <div className="text-center bg-background/50 rounded-lg p-4 border border-border hover:border-accent transition-colors">
                 <div className="text-2xl font-bold text-accent">{userStats.favoriteMessages}</div>
                 <div className="text-sm text-muted-foreground uppercase tracking-wide">Favorites</div>
-              </div>
-              <div className="text-center bg-background/50 rounded-lg p-4 border border-border hover:border-accent transition-colors">
-                <div className="text-2xl font-bold text-accent">{userStats.totalSpent}</div>
-                <div className="text-sm text-muted-foreground uppercase tracking-wide">Spent</div>
               </div>
               <div className="text-center bg-background/50 rounded-lg p-4 border border-border hover:border-accent transition-colors">
                 <div className="text-2xl font-bold text-accent">234</div>
