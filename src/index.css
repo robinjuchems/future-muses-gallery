@@ -2,41 +2,88 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
+/* FUTURE Platform Design System - 032c & Aeyde Inspired Aesthetic */
+
+@import url('https://fonts.googleapis.com/css2?family=Futura:wght@300;400;500;600;700&display=swap');
 
 @layer base {
   :root {
+    /* Base Colors - Clean & Minimal */
     --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
-
+    --foreground: 0 0% 20%;
+    
+    /* Card & Surfaces */
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 0 0% 20%;
+    
+    /* Primary - Deep Black for Premium Feel */
+    --primary: 0 0% 0%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Secondary - Soft Neutrals */
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 20%;
+    
+    /* Accent - Signature Red */
+    --accent: 0 100% 50%;
+    --accent-foreground: 0 0% 100%;
+    
+    /* Muted - Sophisticated Grays */
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+    
+    /* Borders & Inputs */
+    --border: 0 0% 90%;
+    --input: 0 0% 96%;
+    --ring: 0 100% 50%;
+    
+    /* Special Design Tokens */
+    --accent-soft: 0 100% 95%;
+    --accent-hover: 0 100% 45%;
+    --luxury-beige: 40 10% 92%;
+    --luxury-pink: 350 30% 88%;
+    --text-light: 0 0% 60%;
+    
+    /* Shadows & Effects */
+    --shadow-elegant: 0 0% 0% / 0.1;
+    --shadow-card: 0 0% 0% / 0.05;
+    
+    /* Spacing System */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 2rem;
+    --spacing-lg: 4rem;
+    --spacing-xl: 6rem;
+    
+    --radius: 0.375rem;
+  }
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
-
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
-
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
-
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
-
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
-
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
-
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
-
-    --radius: 0.5rem;
+  .dark {
+    --background: 0 0% 5%;
+    --foreground: 0 0% 95%;
+    
+    --card: 0 0% 5%;
+    --card-foreground: 0 0% 95%;
+    
+    --primary: 0 0% 100%;
+    --primary-foreground: 0 0% 0%;
+    
+    --secondary: 0 0% 10%;
+    --secondary-foreground: 0 0% 95%;
+    
+    --muted: 0 0% 10%;
+    --muted-foreground: 0 0% 60%;
+    
+    --accent: 0 100% 50%;
+    --accent-foreground: 0 0% 100%;
+    
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 0 100% 50%;
+    
+    --luxury-beige: 40 5% 15%;
+    --luxury-pink: 350 15% 15%;
+    --text-light: 0 0% 70%;
 
     --sidebar-background: 0 0% 98%;
 
@@ -54,44 +101,6 @@ All colors MUST be HSL.
 
     --sidebar-ring: 217.2 91.2% 59.8%;
   }
-
-  .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
-
-    --card: 222.2 84% 4.9%;
-    --card-foreground: 210 40% 98%;
-
-    --popover: 222.2 84% 4.9%;
-    --popover-foreground: 210 40% 98%;
-
-    --primary: 210 40% 98%;
-    --primary-foreground: 222.2 47.4% 11.2%;
-
-    --secondary: 217.2 32.6% 17.5%;
-    --secondary-foreground: 210 40% 98%;
-
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
-
-    --accent: 217.2 32.6% 17.5%;
-    --accent-foreground: 210 40% 98%;
-
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
-
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 212.7 26.8% 83.9%;
-    --sidebar-background: 240 5.9% 10%;
-    --sidebar-foreground: 240 4.8% 95.9%;
-    --sidebar-primary: 224.3 76.3% 48%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 240 3.7% 15.9%;
-    --sidebar-accent-foreground: 240 4.8% 95.9%;
-    --sidebar-border: 240 3.7% 15.9%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
-  }
 }
 
 @layer base {
@@ -100,6 +109,84 @@ All colors MUST be HSL.
   }
 
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground font-futura antialiased;
+  }
+}
+
+@layer components {
+  /* FUTURE Brand Typography */
+  .future-logo {
+    @apply font-futura font-bold uppercase tracking-wider text-primary;
+  }
+  
+  /* Luxury Button Variants */
+  .btn-luxury {
+    @apply inline-flex items-center justify-center px-6 py-3 font-futura font-medium text-sm uppercase tracking-wider border-0 rounded-sm transition-all duration-300 hover:transform hover:-translate-y-0.5;
+  }
+  
+  .btn-primary {
+    @apply btn-luxury bg-accent text-accent-foreground hover:bg-accent-hover shadow-md hover:shadow-lg;
+  }
+  
+  .btn-outline {
+    @apply btn-luxury bg-transparent text-primary border border-border hover:bg-secondary;
+  }
+  
+  /* Muse Cards */
+  .muse-card {
+    @apply bg-card rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 hover:transform hover:-translate-y-1;
+  }
+  
+  .muse-card-featured {
+    @apply muse-card border border-luxury-pink bg-gradient-to-br from-card to-luxury-beige;
+  }
+  
+  /* Navigation */
+  .nav-link {
+    @apply font-futura font-medium text-sm uppercase tracking-wider text-muted-foreground hover:text-accent transition-colors duration-300 relative;
+  }
+  
+  .nav-link::after {
+    @apply content-[''] absolute bottom-0 left-0 w-0 h-0.5 bg-accent transition-all duration-300;
+  }
+  
+  .nav-link:hover::after {
+    @apply w-full;
+  }
+  
+  /* Content Grid */
+  .content-grid {
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8;
+  }
+  
+  /* Elegant Spacing */
+  .section-padding {
+    @apply px-4 md:px-8 py-12 md:py-16 lg:py-20;
+  }
+  
+  .container-luxury {
+    @apply max-w-7xl mx-auto section-padding;
+  }
+  
+  /* Text Styles */
+  .text-luxury {
+    @apply font-futura font-light text-muted-foreground leading-relaxed;
+  }
+  
+  .heading-primary {
+    @apply font-futura font-bold text-4xl md:text-5xl lg:text-6xl text-primary leading-tight;
+  }
+  
+  .heading-secondary {
+    @apply font-futura font-semibold text-2xl md:text-3xl text-primary leading-tight;
+  }
+  
+  /* Animations */
+  .fade-in {
+    @apply animate-fade-in;
+  }
+  
+  .hover-lift {
+    @apply transition-transform duration-300 hover:-translate-y-1;
   }
 }
