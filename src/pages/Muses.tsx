@@ -9,6 +9,8 @@ import lovabellHero from '@/assets/lovabell-hero.jpg';
 import museLuna from '@/assets/muse-luna.jpg';
 import museElena from '@/assets/muse-elena.jpg';
 import museRuby from '@/assets/muse-ruby.jpg';
+import museSophia from '@/assets/muse-sophia.jpg';
+import museAmara from '@/assets/muse-amara.jpg';
 
 const Muses = () => {
   const muses = [
@@ -81,6 +83,26 @@ const Muses = () => {
       posts: 334,
       isSubscribed: false,
       subscriptionPrice: 0
+    },
+    {
+      id: 8,
+      name: "Sophia",
+      avatar: museSophia,
+      description: "Kurvige Schönheit mit Selbstbewusstsein. Körperpositivität und echte Weiblichkeit.",
+      followers: "118K",
+      posts: 612,
+      isSubscribed: false,
+      subscriptionPrice: 18.99
+    },
+    {
+      id: 9,
+      name: "Amara",
+      avatar: museAmara,
+      description: "Elegante Schönheit mit natürlicher Ausstrahlung. Authentische Gespräche und Stil.",
+      followers: "143K",
+      posts: 789,
+      isSubscribed: false,
+      subscriptionPrice: 21.99
     }
   ];
 
