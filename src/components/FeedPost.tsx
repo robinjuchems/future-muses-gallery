@@ -42,7 +42,7 @@ const FeedPost = ({ muse, content, stats, timestamp, isLocked = false }: FeedPos
             )}
           </div>
           <div>
-            <h3 className="font-ink font-semibold text-foreground">{muse.name}</h3>
+            <h3 className="font-inter font-semibold text-foreground">{muse.name}</h3>
             <p className="text-muted-foreground text-sm">{timestamp}</p>
           </div>
         </div>
@@ -65,7 +65,7 @@ const FeedPost = ({ muse, content, stats, timestamp, isLocked = false }: FeedPos
                 <div className="w-16 h-16 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
                   <Eye className="w-8 h-8" />
                 </div>
-                <p className="font-ink font-medium mb-2">Premium Content</p>
+                <p className="font-inter font-medium mb-2">Premium Content</p>
                 <button className="btn-primary text-sm">
                   Subscribe to View
                 </button>
@@ -78,7 +78,7 @@ const FeedPost = ({ muse, content, stats, timestamp, isLocked = false }: FeedPos
       {content.caption && (
         <div className="p-4">
           <p className="text-foreground leading-relaxed">
-            <span className="font-ink font-medium">{muse.name}</span>{' '}
+            <span className="font-inter font-medium">{muse.name}</span>{' '}
             {showFullText ? content.caption : content.caption.slice(0, 120)}
             {content.caption.length > 120 && (
               <button 
@@ -103,11 +103,11 @@ const FeedPost = ({ muse, content, stats, timestamp, isLocked = false }: FeedPos
               }`}
             >
               <Heart className={`w-6 h-6 ${isLiked ? 'fill-current' : ''}`} />
-              <span className="font-ink font-medium">{stats.likes + (isLiked ? 1 : 0)}</span>
+              <span className="font-inter font-medium">{stats.likes + (isLiked ? 1 : 0)}</span>
             </button>
             <button className="flex items-center space-x-2 text-muted-foreground hover:text-foreground transition-colors">
               <MessageCircle className="w-6 h-6" />
-              <span className="font-ink font-medium">{stats.comments}</span>
+              <span className="font-inter font-medium">{stats.comments}</span>
             </button>
             <button className="text-muted-foreground hover:text-foreground transition-colors">
               <Share className="w-6 h-6" />
