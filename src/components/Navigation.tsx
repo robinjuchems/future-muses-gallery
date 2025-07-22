@@ -30,7 +30,7 @@ const Navigation = () => {
               to="/muses" 
               className={`nav-link px-4 py-2 rounded-lg transition-all duration-300 hover:bg-accent/10 hover:text-accent hover:shadow-glow ${location.pathname === '/muses' ? 'text-accent bg-accent/10' : ''}`}
             >
-              Muses
+              MUSES
             </Link>
             <Link 
               to="/explore" 
@@ -77,7 +77,7 @@ const Navigation = () => {
         {isMenuOpen && <div className="md:hidden border-t border-border bg-background">
             <div className="px-2 pt-2 pb-3 space-y-1">
               <Link to="/" className={`block px-3 py-2 nav-link ${location.pathname === '/' ? 'text-accent' : ''}`}>Home</Link>
-              <Link to="/muses" className={`block px-3 py-2 nav-link ${location.pathname === '/muses' ? 'text-accent' : ''}`}>Muses</Link>
+              <Link to="/muses" className={`block px-3 py-2 nav-link ${location.pathname === '/muses' ? 'text-accent' : ''}`}>MUSES</Link>
               <Link to="/explore" className={`block px-3 py-2 nav-link ${location.pathname === '/explore' ? 'text-accent' : ''}`}>Explore</Link>
               <Link to="/premium" className={`block px-3 py-2 nav-link ${location.pathname === '/premium' ? 'text-accent' : ''}`}>Premium</Link>
               <div className="border-t border-border mt-4 pt-4">
