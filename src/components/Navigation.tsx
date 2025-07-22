@@ -12,10 +12,9 @@ const Navigation = () => {
           <div className="flex-shrink-0">
             <Link 
               to="/" 
-              className="future-logo text-2xl hover:text-accent transition-colors duration-300 relative group"
+              className="future-logo text-2xl hover:text-accent transition-all duration-300 hover:scale-105"
             >
               FUTURESEX
-              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover:w-full"></span>
             </Link>
           </div>
 
@@ -23,48 +22,44 @@ const Navigation = () => {
           <div className="hidden md:flex items-center space-x-8">
             <Link 
               to="/" 
-              className={`nav-link relative group ${location.pathname === '/' ? 'text-accent' : ''}`}
+              className={`nav-link px-4 py-2 rounded-lg transition-all duration-300 hover:bg-accent/10 hover:text-accent hover:shadow-glow ${location.pathname === '/' ? 'text-accent bg-accent/10' : ''}`}
             >
               Home
-              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover:w-full"></span>
             </Link>
             <Link 
               to="/muses" 
-              className={`nav-link relative group ${location.pathname === '/muses' ? 'text-accent' : ''}`}
+              className={`nav-link px-4 py-2 rounded-lg transition-all duration-300 hover:bg-accent/10 hover:text-accent hover:shadow-glow ${location.pathname === '/muses' ? 'text-accent bg-accent/10' : ''}`}
             >
               Muses
-              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover:w-full"></span>
             </Link>
             <Link 
               to="/explore" 
-              className={`nav-link relative group ${location.pathname === '/explore' ? 'text-accent' : ''}`}
+              className={`nav-link px-4 py-2 rounded-lg transition-all duration-300 hover:bg-accent/10 hover:text-accent hover:shadow-glow ${location.pathname === '/explore' ? 'text-accent bg-accent/10' : ''}`}
             >
               Explore
-              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover:w-full"></span>
             </Link>
             <Link 
               to="/premium" 
-              className={`nav-link relative group ${location.pathname === '/premium' ? 'text-accent' : ''}`}
+              className={`nav-link px-4 py-2 rounded-lg transition-all duration-300 hover:bg-accent/10 hover:text-accent hover:shadow-glow ${location.pathname === '/premium' ? 'text-accent bg-accent/10' : ''}`}
             >
               Premium
-              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover:w-full"></span>
             </Link>
           </div>
 
           {/* Desktop Actions */}
           <div className="hidden md:flex items-center space-x-4">
-            <button className="p-2 text-muted-foreground hover:text-accent transition-all duration-300 hover:bg-secondary rounded-lg hover:shadow-glow">
+            <button className="p-3 text-muted-foreground hover:text-accent transition-all duration-300 hover:bg-accent/10 rounded-xl hover:scale-110">
               <Heart className="w-5 h-5" />
             </button>
-            <button className="p-2 text-muted-foreground hover:text-accent transition-all duration-300 hover:bg-secondary rounded-lg hover:shadow-glow">
+            <button className="p-3 text-muted-foreground hover:text-accent transition-all duration-300 hover:bg-accent/10 rounded-xl hover:scale-110">
               <MessageCircle className="w-5 h-5" />
             </button>
-            <Link to="/premium" className="btn-primary hover:shadow-glow">
+            <Link to="/premium" className="btn-primary hover:shadow-glow hover:scale-105">
               Subscribe
             </Link>
             <Link 
               to="/profile" 
-              className="p-2 text-muted-foreground hover:text-accent transition-all duration-300 hover:bg-secondary rounded-lg hover:shadow-glow"
+              className="p-3 text-muted-foreground hover:text-accent transition-all duration-300 hover:bg-accent/10 rounded-xl hover:scale-110"
             >
               <User className="w-6 h-6" />
             </Link>
