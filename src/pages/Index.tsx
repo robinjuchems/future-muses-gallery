@@ -115,7 +115,7 @@ const Index = () => {
       <Navigation />
       
       {/* Hero Section */}
-      <div className="pt-20 pb-12 relative overflow-hidden">
+      <div className="pt-24 pb-12 relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-br from-background via-secondary to-background"></div>
         <div className="absolute inset-0" style={{ background: 'var(--gradient-hero)' }}></div>
         
